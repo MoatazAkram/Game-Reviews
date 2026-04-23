@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Game Reviews</title>
+
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <section class="games">
+      <header>
+        <img
+          class="w-100"
+          src="./assets/images/wraper.png"
+          alt="games-background"
+          id="navBg"
+        />
+      </header>
+      <nav
+        class="navbar position-sticky top-0 navbar-expand-lg col-md-6 col-lg-9 mx-auto"
+      id="nav">
+        <div class="container">
+          <h5 class="navbar-brand mb-0 text-uppercase">
+            <img src="./assets/images/logo-sm.png" alt="logo" />
+            Game Reviews
+          </h5>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a
+                  class="nav-link active"
+                  data-category="mmorpg"
+                  aria-current="page"
+                  href="#"
+                  >mmorpg</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" data-category="shooter" href="#">shooter</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" data-category="sailing" href="#">sailing</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" data-category="permadeath" href="#"
+                  >permadeath</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" data-category="superhero" href="#"
+                  >superhero</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" data-category="pixel" href="#">pixel</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+
+      <main id="mainContainer" class="container my-5 home">
+  
+        <section class="games-wrapper position-relative">
+         
+            <div class="loading" id="loader">
+              <span class="loader"></span>
+            </div>
+          <div
+            class="row row-cols-1 row-cols-md-2 row-cols-lg-3 row-cols-xl-4 g-4"
+            id="gamesData"
+          >
+      
+          </div>
+        </section>
+      </main>
+
+      <section class="details d-none" id="allDetails">
+        <div class="container">
+        <div class="header d-flex align-items-center justify-content-between d-none" id="detailsHeader">
+            <h1 class="text-center py-4 h3">Details Game</h1>
+            <button class="btn btn-close" id="closeBtn"></button>
+          </div>
+          <div class="row" id="detailsData">
+
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script type="module" src="./js/index.js"></script>
+  </body>
+</html>

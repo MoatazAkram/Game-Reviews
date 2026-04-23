@@ -1,0 +1,204 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+*::-webkit-scrollbar {
+    width: 10px;
+}
+*::-webkit-scrollbar-track {
+    background: #32383e;
+    border-radius: 10px;
+}
+*::-webkit-scrollbar-thumb {
+    background-color: #1f2226;
+    border-radius: 7px;
+    border: 3px solid #1f2226;
+}
+body{
+    font-family: "Comfortaa", cursive;
+    background-color: #272b30;
+    min-width: 100%;
+    min-height: 100%;
+}
+header img{
+    max-height: 30vh;
+    object-fit: cover;
+}
+nav{
+    border-radius: 20px !important;
+    background-color: rgb(58, 73, 123) !important;
+    margin-top: -30px;
+    box-shadow: 0 0 10px rgb(0 0 0 / 0.7);
+    z-index: 999;
+}
+.navbar-brand img{
+    width: 100%;
+    max-width: 40px;
+}
+.navbar-brand{
+    color: #fff;
+}
+.navbar-brand:hover{
+    color: #fff;
+}
+.navbar .container a{
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 14px;
+    font-family: 800;
+}
+.nav-link.active, .nav-link:hover{
+    color: #09c !important;
+    transition: color 0.5s;
+}
+.card{
+    background-color: #272b30;
+    cursor: pointer;
+    transition: transform 0.5s ease, box-shadow 0.3s ease;
+    position: relative;
+}
+.card-body{
+    padding: 0.75rem;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+.card:hover{
+    transform: scale(1.03);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+.card-top{
+    margin-top: 10px;
+    margin-bottom: 8px;
+}
+.card-top h3{
+    color: #fff;
+    font-size: 0.875em;
+    font-weight: 600;
+}
+.card-top span{
+    color: #fff;
+    background-color: #4a6792;
+    font-size: 13px;
+    border-radius: 0.375rem;
+    font-weight: 800;
+}
+.card-top span:hover{
+   background-color: RGBA(13, 110, 253);
+   transition: 0.5s;
+}
+.card-mid{
+    color: #888a8d;
+    flex-grow: 1;
+}
+.card-mid p{
+    font-size: 15px;
+    font-weight: 500;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-align: center;
+}
+.card-footer{
+    gap: 0.5rem;
+    justify-content: space-between !important;
+    align-items: center;
+    flex-wrap: nowrap;   
+}
+.card-footer span{
+    background-color: #32383e;
+    color: #fff;
+    border-radius: 0.375rem;
+    padding: 0.2rem;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    max-width: 100%;
+    text-overflow: ellipsis;
+}
+.card-image{
+    overflow: hidden;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    filter: grayscale(70%);
+    transition: 2s ease;
+}
+.card-image:hover{
+    filter: grayscale(0%);
+}
+.details{
+    background-color: #272729be;
+    backdrop-filter: blur(4px);
+    min-height: 100vh;
+}
+.details h1{
+    font-weight: 550;
+}
+.details h1,h3,p{
+    color: #fff;
+}
+.details span{
+    color: #000;
+    background-color: #0dcaf0;
+    padding: 0.35em 0.65em;
+    font-size: 0.75em;
+    font-weight: 700;
+    border-radius: 0.375rem;
+}
+.details p{
+    margin-bottom: 1rem;
+}
+.small{
+    font-size: 1rem;
+}
+.details a , .details a:hover{
+    color: white !important;
+}
+#closeBtn{
+    filter: invert(1);
+}
+
+.loading {
+    position: fixed;
+    z-index: 9999;
+    inset: 0;
+    background-color: #272b30e3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.loader {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    display: inline-block;
+    border-top: 4px solid #fff;
+    border-right: 4px solid transparent;
+    box-sizing: border-box;
+    animation: rotation 1s linear infinite;
+    position: relative;
+}
+.loader::after {
+    content: "";
+    box-sizing: border-box;
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border-left: 4px solid #ff3d00;
+    border-bottom: 4px solid transparent;
+    animation: rotation 0.5s linear infinite reverse;
+}
+@keyframes rotation {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
